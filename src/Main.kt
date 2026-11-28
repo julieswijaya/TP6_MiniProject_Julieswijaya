@@ -6,17 +6,21 @@ fun main() {
     println()
 
     println("=== MENU UTAMA ===")
-    println("1. Mulai")
-    println("2. Tentang Aplikasi")
+    println("1. Lihat daftar tugas")
+    println("2. Tambah tugas")
+    println("3. Cari tugas")
+    println("4. Tandai tugas selesai")
     println("0. Keluar")
     print("Pilih menu: ")
 
     val pilihan = readln()
 
     when (pilihan) {
-        "1" -> println("Menu Agenda Tugas Siswa dibuka.")
-        "2" -> println("Aplikasi Agenda Tugas Siswa dibuat untuk praktikum TP6.")
-        "0" -> println("Terima kasih telah menggunakan aplikasi.")
+        "1" -> println("Menu daftar tugas dipilih.")
+        "2" -> println("Menu tambah tugas dipilih.")
+        "3" -> println("Menu pencarian tugas dipilih.")
+        "4" -> println("Menu tandai tugas selesai dipilih.")
+        "0" -> println("Terima kasih telah menggunakan Agenda Tugas Siswa.")
         else -> println("Pilihan tidak valid.")
     }
 }
